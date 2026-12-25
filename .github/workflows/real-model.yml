@@ -1,0 +1,23 @@
+# 真的從網路下載最小的模型、標一篇短文。要下載約 1.7 GB，所以只在手動按的時候跑
+name: real model
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  first-use:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      RHL_CONFIG: ${{ github.workspace }}/ci-config.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - run: echo '{"model":"Qwen/Qwen3-0.6B"}' > ci-config.json
+      - run: uv run rhl download Qwen/Qwen3-0.6B stanza:zh-hant
+      - name: Mark a short text
+        run: |
+          printf '潮汐是海水受到月球引力而規律漲落的現象。\n\n站在海邊的人很早就發現，海水每天漲落兩次。真正的原因是月球的引力。\n\n地球自轉的時候，同一片海岸會先後經過兩個隆起，所以一天有兩次漲潮。\n' > tides.txt
+          uv run rhl mark tides.txt --title 潮汐的原因 -y
+          ls -l *.html
+          grep -q '"icr_sel"' *.html

@@ -1,0 +1,1750 @@
+{
+ "app.add": {
+  "zh-Hant": "加入",
+  "en": "Add"
+ },
+ "app.advanced": {
+  "zh-Hant": "進階與實驗",
+  "en": "Advanced and experimental"
+ },
+ "app.all_done": {
+  "zh-Hant": "全部處理好了",
+  "en": "All chapters ready"
+ },
+ "app.already": {
+  "zh-Hant": "選的章都處理過了。",
+  "en": "These chapters are already processed."
+ },
+ "app.back": {
+  "zh-Hant": "← 回書庫",
+  "en": "← Back to library"
+ },
+ "app.cancel": {
+  "zh-Hant": "取消",
+  "en": "Cancel"
+ },
+ "app.canceling": {
+  "zh-Hant": "正在取消…",
+  "en": "Canceling…"
+ },
+ "app.checking": {
+  "zh-Hant": "讀取中：{name}",
+  "en": "Reading {name}"
+ },
+ "app.choose": {
+  "zh-Hant": "選擇檔案",
+  "en": "Choose files"
+ },
+ "app.delete": {
+  "zh-Hant": "刪除",
+  "en": "Delete"
+ },
+ "app.delete_named": {
+  "zh-Hant": "刪除《{title}》",
+  "en": "Delete “{title}”"
+ },
+ "app.delete_q": {
+  "zh-Hant": "刪除《{title}》？",
+  "en": "Delete “{title}”?"
+ },
+ "app.delete_what": {
+  "zh-Hant": "書庫裡的這份副本、標示結果和匯出檔會一起刪掉，沒辦法復原。你電腦上的原檔不受影響。",
+  "en": "This removes the library copy, its highlighting results and exported files. It can't be undone. The original file on your computer isn't affected."
+ },
+ "app.dismiss": {
+  "zh-Hant": "關閉",
+  "en": "Dismiss"
+ },
+ "app.doc_lang": {
+  "zh-Hant": "文件的語言",
+  "en": "Document language"
+ },
+ "app.done": {
+  "zh-Hant": "處理好了",
+  "en": "Ready"
+ },
+ "app.download_use": {
+  "zh-Hant": "下載並使用",
+  "en": "Download and use"
+ },
+ "app.downloaded": {
+  "zh-Hant": "已下載",
+  "en": "Downloaded"
+ },
+ "app.downloading": {
+  "zh-Hant": "下載中：{model}（{done}／{total}）",
+  "en": "Downloading {model} ({done} of {total})"
+ },
+ "app.drop": {
+  "zh-Hant": "把書或文章拖進來",
+  "en": "Drop a book or article here"
+ },
+ "app.empty": {
+  "zh-Hant": "加入一份文件後，選要處理的章節，模型讀完就能在這裡打開。重要的片語會加粗，不重要的會變淡。",
+  "en": "Add a document and choose which chapters to process. Once the model has read them, open the book here: key phrases are bold and minor ones are faded."
+ },
+ "app.empty_title": {
+  "zh-Hant": "書庫還是空的",
+  "en": "Your library is empty"
+ },
+ "app.english_get": {
+  "zh-Hant": "下載英文斷詞模型（{size}）",
+  "en": "Download the English parser ({size})"
+ },
+ "app.english_note": {
+  "zh-Hant": "英文是實驗功能：規則從中文對應過來，還沒有用英文資料校正，標示可能不夠準。",
+  "en": "English is experimental. The rules are adapted from Chinese and haven't been calibrated on English, so highlights may be less accurate."
+ },
+ "app.english_title": {
+  "zh-Hant": "英文文件（實驗）",
+  "en": "English documents (experimental)"
+ },
+ "app.english_why": {
+  "zh-Hant": "處理英文要另外下載斷詞模型。規則是從中文對應過來的，還沒有用英文資料校正。",
+  "en": "English needs an extra parser. Its rules are adapted from Chinese and haven't been calibrated on English text."
+ },
+ "app.eta_min": {
+  "zh-Hant": "大約還要 {n} 分鐘",
+  "en": "about {n} minutes left"
+ },
+ "app.eta_soon": {
+  "zh-Hant": "快好了",
+  "en": "almost done"
+ },
+ "app.extra": {
+  "zh-Hant": "多算一種方法：{name}",
+  "en": "Also compute: {name}"
+ },
+ "app.formats": {
+  "zh-Hant": "支援 epub、Word（docx）、純文字（txt）、Markdown（md）",
+  "en": "EPUB, Word (DOCX), plain text (TXT) and Markdown (MD)"
+ },
+ "app.goal": {
+  "zh-Hant": "讀者目標（實驗）",
+  "en": "Reading goal (experimental)"
+ },
+ "app.goal_blank": {
+  "zh-Hant": "讀者目標的空格還沒填。",
+  "en": "Fill in the blank in your reading goal."
+ },
+ "app.goal_hint": {
+  "zh-Hant": "告訴模型你想從這本書讀到什麼，標示會偏向那個方向。不同目標的結果分開存，可以切換。效果還在測試。",
+  "en": "Tell the model what you want from this text and the highlighting leans that way. Each goal's results are kept separately so you can switch. How well this works is still being tested."
+ },
+ "app.goal_template": {
+  "zh-Hant": "想更了解＿＿觀點",
+  "en": "I want to understand the ___ perspective"
+ },
+ "app.goal_use": {
+  "zh-Hant": "套用範本",
+  "en": "Use the template"
+ },
+ "app.in_use": {
+  "zh-Hant": "使用中",
+  "en": "In use"
+ },
+ "app.lang_en": {
+  "zh-Hant": "英文（實驗）",
+  "en": "English (experimental)"
+ },
+ "app.lang_zh-hans": {
+  "zh-Hant": "簡體中文",
+  "en": "Simplified Chinese"
+ },
+ "app.lang_zh-hant": {
+  "zh-Hant": "繁體中文",
+  "en": "Traditional Chinese"
+ },
+ "app.library": {
+  "zh-Hant": "書庫",
+  "en": "Library"
+ },
+ "app.license_nc": {
+  "zh-Hant": "{license} 授權，只能非商業使用",
+  "en": "{license} license, non-commercial use only"
+ },
+ "app.license_ok": {
+  "zh-Hant": "{license} 授權，可以商用",
+  "en": "{license} license, commercial use allowed"
+ },
+ "app.loading": {
+  "zh-Hant": "載入中…",
+  "en": "Loading…"
+ },
+ "app.look_hint": {
+  "zh-Hant": "之後在閱讀頁隨時可以換，不用重新處理。",
+  "en": "You can change this anytime while reading, without processing again."
+ },
+ "app.look_mine": {
+  "zh-Hant": "上次的設定",
+  "en": "My last settings"
+ },
+ "app.manage": {
+  "zh-Hant": "加選章節",
+  "en": "More chapters"
+ },
+ "app.model": {
+  "zh-Hant": "模型",
+  "en": "Model"
+ },
+ "app.model_facts": {
+  "zh-Hant": "記憶體約 {mem} GB・找到答案 {hit}%・誤淡化 {faded}%",
+  "en": "Needs about {mem} GB of memory. Answers found {hit}%, wrongly faded {faded}%."
+ },
+ "app.model_tight": {
+  "zh-Hant": "這台電腦的記憶體可能不夠",
+  "en": "This computer may not have enough memory"
+ },
+ "app.n_chapters": {
+  "zh-Hant": "{n} 章",
+  "en": "{n} {n|chapter|chapters}"
+ },
+ "app.n_chars": {
+  "zh-Hant": "{n} 字",
+  "en": "{n} characters"
+ },
+ "app.name": {
+  "zh-Hant": "閱讀重點標示",
+  "en": "Reading Highlight"
+ },
+ "app.no_headings": {
+  "zh-Hant": "這份文件沒有認到任何標題，模型只會用「{title}」判斷重點。標題不貼切的話，先按「改標題」。",
+  "en": "No headings were found, so only the title “{title}” guides the highlighting. If it doesn't describe the text, edit the title first."
+ },
+ "app.open_reading": {
+  "zh-Hant": "打開閱讀",
+  "en": "Open to read"
+ },
+ "app.options": {
+  "zh-Hant": "處理方式",
+  "en": "Options"
+ },
+ "app.paste": {
+  "zh-Hant": "貼上文字",
+  "en": "Paste text"
+ },
+ "app.paste_title": {
+  "zh-Hant": "貼上文字",
+  "en": "Paste text"
+ },
+ "app.pick_chapters": {
+  "zh-Hant": "要處理哪幾章",
+  "en": "Chapters to process"
+ },
+ "app.pick_look": {
+  "zh-Hant": "標示方式",
+  "en": "Highlighting style"
+ },
+ "app.pick_one": {
+  "zh-Hant": "請至少勾選一章。",
+  "en": "Select at least one chapter."
+ },
+ "app.queued": {
+  "zh-Hant": "排隊中，前面還有 {n} 份",
+  "en": "Waiting. {n} {n|job|jobs} ahead."
+ },
+ "app.read": {
+  "zh-Hant": "閱讀",
+  "en": "Read"
+ },
+ "app.refs": {
+  "zh-Hant": "註腳和參考資料也標示",
+  "en": "Also highlight footnotes and references"
+ },
+ "app.rename": {
+  "zh-Hant": "改標題",
+  "en": "Edit title"
+ },
+ "app.rename_note": {
+  "zh-Hant": "模型靠標題判斷重點，所以改了標題後要重新處理；以前的結果會留著。",
+  "en": "The title guides the highlighting, so chapters need processing again after a change. Earlier results are kept."
+ },
+ "app.results": {
+  "zh-Hant": "處理好的結果",
+  "en": "Results"
+ },
+ "app.retry": {
+  "zh-Hant": "重試",
+  "en": "Retry"
+ },
+ "app.save": {
+  "zh-Hant": "儲存",
+  "en": "Save"
+ },
+ "app.select_all": {
+  "zh-Hant": "全選",
+  "en": "Select all"
+ },
+ "app.select_none": {
+  "zh-Hant": "全部不選",
+  "en": "Select none"
+ },
+ "app.set_up": {
+  "zh-Hant": "選章節",
+  "en": "Choose chapters"
+ },
+ "app.setup_begin": {
+  "zh-Hant": "回書庫開始使用",
+  "en": "Go to your library"
+ },
+ "app.setup_needed": {
+  "zh-Hant": "開始之前要先選一個模型。模型在你自己的電腦上跑，文件不會傳出去。",
+  "en": "Choose a model before you start. It runs on your own computer, and your documents never leave it."
+ },
+ "app.setup_open": {
+  "zh-Hant": "模型設定",
+  "en": "Set up the model"
+ },
+ "app.setup_ready": {
+  "zh-Hant": "模型準備好了。",
+  "en": "The model is ready."
+ },
+ "app.setup_running": {
+  "zh-Hant": "正在下載模型（{p}%）。",
+  "en": "Downloading the model ({p}%)."
+ },
+ "app.setup_source": {
+  "zh-Hant": "模型從 Hugging Face 下載，存在這台電腦。找重點的能力用中文閱讀測驗 DRCD 測過：「找到答案」是有加粗到答案的比例，「誤淡化」是答案被變淡的比例。",
+  "en": "Models are downloaded from Hugging Face and stored on this computer. They were screened on DRCD, a Chinese reading test: “answers found” is how often the answer got bold, and “wrongly faded” is how often it was faded."
+ },
+ "app.setup_ssh": {
+  "zh-Hant": "模型在 {host} 上跑（{model}），這台電腦不用下載。要改的話，編輯設定檔。",
+  "en": "The model ({model}) runs on {host}, so nothing needs downloading here. To change this, edit the config file."
+ },
+ "app.setup_title": {
+  "zh-Hant": "選擇模型",
+  "en": "Choose a model"
+ },
+ "app.setup_why": {
+  "zh-Hant": "在我們的測試裡，3B 挑得最準，但也最慢、最吃記憶體；兩個小的差不多。只需要下載一次，之後不用網路。",
+  "en": "In our tests the 3B model picked best, but it's also the slowest and needs the most memory. The two smaller ones are about equal. You download a model once, and after that no internet connection is needed."
+ },
+ "app.some_done": {
+  "zh-Hant": "處理好 {n} 章",
+  "en": "{n} {n|chapter|chapters} ready"
+ },
+ "app.start": {
+  "zh-Hant": "開始處理",
+  "en": "Start processing"
+ },
+ "app.starting": {
+  "zh-Hant": "馬上開始",
+  "en": "Starting soon"
+ },
+ "app.text_label": {
+  "zh-Hant": "內文",
+  "en": "Text"
+ },
+ "app.title_label": {
+  "zh-Hant": "標題",
+  "en": "Title"
+ },
+ "app.title_why": {
+  "zh-Hant": "模型靠標題判斷哪些內容重要，寫得越貼切，標示越準。",
+  "en": "The model uses the title to decide what matters, so a specific title gives better highlighting."
+ },
+ "app.uploading": {
+  "zh-Hant": "上傳中：{name}",
+  "en": "Uploading {name}"
+ },
+ "app.use": {
+  "zh-Hant": "使用這個",
+  "en": "Use this"
+ },
+ "app.variant_goal": {
+  "zh-Hant": "目標：{goal}",
+  "en": "Goal: {goal}"
+ },
+ "app.variant_refs": {
+  "zh-Hant": "含註腳和參考資料",
+  "en": "with footnotes and references"
+ },
+ "app.variant_std": {
+  "zh-Hant": "標準",
+  "en": "Standard"
+ },
+ "app.will_do": {
+  "zh-Hant": "{n} 章，{chars} 字",
+  "en": "{n} {n|chapter|chapters}, {chars} characters"
+ },
+ "app.will_download": {
+  "zh-Hant": "會下載 {size}",
+  "en": "{size} to download"
+ },
+ "cli.about": {
+  "zh-Hant": "用開源模型的注意力，把重要的片語加粗、不重要的變淡，幫助略讀。",
+  "en": "Bolds the phrases that matter and fades the ones that don't, using an open-source model's attention."
+ },
+ "cli.ask_start": {
+  "zh-Hant": "開始嗎？[Y/n]",
+  "en": "Start? [Y/n]"
+ },
+ "cli.bold": {
+  "zh-Hant": "每段加粗幾 %",
+  "en": "percent of each paragraph to bold"
+ },
+ "cli.cached": {
+  "zh-Hant": "這份文件用同樣的設定算過了，直接沿用：{path}",
+  "en": "Already processed with these settings; reusing {path}"
+ },
+ "cli.cap": {
+  "zh-Hant": "每句最多幾個粗體，0＝不限（句不適用）",
+  "en": "most bold units per sentence, 0 = no limit (not for sentences)"
+ },
+ "cli.chapters": {
+  "zh-Hant": "只處理這幾章，例如 1,3-5（編號看 --list）；預設整本",
+  "en": "only these chapters, e.g. 1,3-5 (see --list); default: all"
+ },
+ "cli.doc_lang": {
+  "zh-Hant": "文件的語言（預設自動判斷）",
+  "en": "document language (default: detect)"
+ },
+ "cli.download": {
+  "zh-Hant": "下載模型，例如 Qwen/Qwen3-0.6B stanza:zh-hant",
+  "en": "download models, e.g. Qwen/Qwen3-0.6B stanza:zh-hant"
+ },
+ "cli.download_what": {
+  "zh-Hant": "模型代號，或 stanza:zh-hant",
+  "en": "model id, or stanza:zh-hant"
+ },
+ "cli.epub": {
+  "zh-Hant": "輸出標好重點的 epub（複製原書再改，原檔不動）",
+  "en": "write a highlighted copy of an EPUB (the original is untouched)"
+ },
+ "cli.epub_file": {
+  "zh-Hant": "原書 epub",
+  "en": "the original EPUB"
+ },
+ "cli.epub_long": {
+  "zh-Hant": "分數算過就直接用（幾秒）；沒算過會先跑模型。設定可以從網頁上「複製產生 epub 的指令」拿。",
+  "en": "Reuses scores if the book was processed before (a few seconds); otherwise runs the model first. You can copy a ready-made command from the reading page."
+ },
+ "cli.epub_settings": {
+  "zh-Hant": "設定：{method}・{level}・加粗 {bold}%・淡化 {fade}%×2",
+  "en": "Settings: {method}, {level}, bold {bold}%, fade {fade}% × 2"
+ },
+ "cli.epub_stats": {
+  "zh-Hant": "加粗 {bold}、淡 1 {fade1}、淡 2 {fade2}；改了 {files} 個檔、{spans} 處",
+  "en": "Bold {bold}, fade 1 {fade1}, fade 2 {fade2}; changed {files} {files|file|files} in {spans} places"
+ },
+ "cli.epub_unaligned": {
+  "zh-Hant": "⚠ 有 {n} 段對不回原書，這些段落沒有標示（例如：{ex}）",
+  "en": "⚠ {n} {n|paragraph|paragraphs} couldn't be matched to the original and {n|was|were} left unmarked (e.g. {ex})"
+ },
+ "cli.fade": {
+  "zh-Hant": "每級淡化幾 %（淡 1、淡 2 各這麼多）",
+  "en": "percent of each paragraph per fade level (there are two)"
+ },
+ "cli.file": {
+  "zh-Hant": "epub、docx、txt 或 md",
+  "en": "EPUB, DOCX, TXT or MD file"
+ },
+ "cli.force": {
+  "zh-Hant": "算過也重算",
+  "en": "recompute even if cached"
+ },
+ "cli.found": {
+  "zh-Hant": "《{title}》（{format}）認到 {n} 章：",
+  "en": "“{title}” ({format}): found {n} {n|chapter|chapters}"
+ },
+ "cli.goal": {
+  "zh-Hant": "讀者目標（實驗），例如「想更了解生物學觀點」",
+  "en": "reading goal (experimental), e.g. \"understand the biological view\""
+ },
+ "cli.host": {
+  "zh-Hant": "這次送到哪一台電腦跑（ssh 名稱）；預設看設定檔",
+  "en": "run on this computer over ssh; default: from the config file"
+ },
+ "cli.installed": {
+  "zh-Hant": "已下載",
+  "en": "downloaded"
+ },
+ "cli.level": {
+  "zh-Hant": "標示單位：詞、片語、向量片語、句",
+  "en": "unit: word, phrase, vphrase (vector phrase) or sentence"
+ },
+ "cli.list": {
+  "zh-Hant": "只列出認到的章，不處理",
+  "en": "list the chapters found, without processing"
+ },
+ "cli.listen": {
+  "zh-Hant": "local＝只有這台電腦；tailscale＝再加上自己的 Tailscale 網路",
+  "en": "local = this computer only; tailscale = also your Tailscale network"
+ },
+ "cli.mark": {
+  "zh-Hant": "處理一份文件，輸出標好重點的網頁",
+  "en": "process a document into a highlighted web page"
+ },
+ "cli.mark_long": {
+  "zh-Hant": "把 epub、docx、txt、md 標好重點，在原檔旁邊輸出一個網頁檔。",
+  "en": "Highlights an EPUB, DOCX, TXT or MD file and writes a single web page next to it."
+ },
+ "cli.merge": {
+  "zh-Hant": "連續的短段湊到至少幾個單位再算比例，0＝不併（詩、對話多的小說用 10）",
+  "en": "group short paragraphs until they have this many units, 0 = off (use 10 for poetry or dialogue)"
+ },
+ "cli.model_line": {
+  "zh-Hant": "{mark} {id}　{gb} GB　{license}　{state}",
+  "en": "{mark} {id}  {gb} GB  {license}  {state}"
+ },
+ "cli.models": {
+  "zh-Hant": "列出可以用的模型",
+  "en": "list available models"
+ },
+ "cli.no_headings": {
+  "zh-Hant": "⚠ 沒認到任何標題，只用「{title}」判斷重點。標題不貼切時，請用 --title 自己給。",
+  "en": "⚠ No headings found, so only the title “{title}” guides the highlighting. Use --title if it doesn't describe the text."
+ },
+ "cli.not_installed": {
+  "zh-Hant": "未下載",
+  "en": "not downloaded"
+ },
+ "cli.not_started": {
+  "zh-Hant": "沒有開始。",
+  "en": "Not started."
+ },
+ "cli.on_shelf": {
+  "zh-Hant": "已放進書櫃：{path}",
+  "en": "Added to your bookshelf: {path}"
+ },
+ "cli.out": {
+  "zh-Hant": "輸出到哪裡（預設在原檔旁邊）",
+  "en": "output path (default: next to the original)"
+ },
+ "cli.port": {
+  "zh-Hant": "連接埠（預設看設定檔，8862）",
+  "en": "port (default: from the config file, 8862)"
+ },
+ "cli.refs": {
+  "zh-Hant": "註腳和參考資料也送進模型（實驗用）",
+  "en": "also score footnotes and references (experimental)"
+ },
+ "cli.saved": {
+  "zh-Hant": "分數和斷詞存在：{path}",
+  "en": "Scores saved in {path}"
+ },
+ "cli.saved_fallback": {
+  "zh-Hant": "⚠ 找不到資料位置（外接碟可能沒接上），這次的分數先存在暫存位置。",
+  "en": "⚠ The data folder isn't available (is the external drive connected?), so scores were saved to the cache folder instead."
+ },
+ "cli.serve": {
+  "zh-Hant": "開網頁程式（在瀏覽器裡用）",
+  "en": "start the web app"
+ },
+ "cli.serving": {
+  "zh-Hant": "網頁程式開好了：{url}",
+  "en": "Web app running at {url}"
+ },
+ "cli.shelf": {
+  "zh-Hant": "另外放一份進書櫃（位置在設定檔的 shelf.target）",
+  "en": "also copy it to your bookshelf (shelf.target in the config file)"
+ },
+ "cli.stanza_line": {
+  "zh-Hant": "中文斷詞模型（Stanza）：{state}",
+  "en": "Chinese parser (Stanza): {state}"
+ },
+ "cli.strength": {
+  "zh-Hant": "淡化程度 %",
+  "en": "fade strength in percent"
+ },
+ "cli.title": {
+  "zh-Hant": "自己給書名（沒有標題、或檔名不好時用；模型靠它判斷重點）",
+  "en": "set the title (use this when the file has none; the model relies on it)"
+ },
+ "cli.unit": {
+  "zh-Hant": "{i}. {name}　{chars} 字、{paras} 段",
+  "en": "{i}. {name}  {chars} characters, {paras} {paras|paragraph|paragraphs}"
+ },
+ "cli.w_icr": {
+  "zh-Hant": "注意力法裡標題相關度的權重 %",
+  "en": "weight of title relevance in the attention method, in percent"
+ },
+ "cli.weight": {
+  "zh-Hant": "粗體粗細（500 到 900）",
+  "en": "bold weight (500 to 900)"
+ },
+ "cli.will_do": {
+  "zh-Hant": "要處理 {n} 章、共 {chars} 字。",
+  "en": "Will process {n} {n|chapter|chapters}, {chars} characters."
+ },
+ "cli.with": {
+  "zh-Hant": "多算的方法：embed（嵌入）、cppl（對比困惑度）",
+  "en": "extra methods to compute: embed (embeddings), cppl (contrastive perplexity)"
+ },
+ "cli.worker": {
+  "zh-Hant": "（程式自己用）跑模型的部分",
+  "en": "(internal) runs the model"
+ },
+ "cli.wrote_epub": {
+  "zh-Hant": "epub：{path}（{mb} MB）",
+  "en": "EPUB: {path} ({mb} MB)"
+ },
+ "cli.wrote_html": {
+  "zh-Hant": "網頁：{path}（{mb} MB）",
+  "en": "Web page: {path} ({mb} MB)"
+ },
+ "cli.yes": {
+  "zh-Hant": "不用再問「開始嗎」",
+  "en": "don't ask before starting"
+ },
+ "cmp.a": {
+  "zh-Hant": "A 比較好",
+  "en": "A is better"
+ },
+ "cmp.ask": {
+  "zh-Hant": "先讀過兩邊，再選。粗體有沒有落在重點上？有沒有重要的字被淡掉？比完再告訴你哪邊是哪種方法。",
+  "en": "Read both, then choose. Is the bold on what matters? Is anything important faded? You'll see which method was which at the end."
+ },
+ "cmp.b": {
+  "zh-Hant": "B 比較好",
+  "en": "B is better"
+ },
+ "cmp.by_level": {
+  "zh-Hant": "以{level}為單位",
+  "en": "By {level}"
+ },
+ "cmp.clear": {
+  "zh-Hant": "清除",
+  "en": "Clear"
+ },
+ "cmp.clear_confirm": {
+  "zh-Hant": "清除這個模型的比較紀錄？這沒辦法復原。",
+  "en": "Clear your comparisons for this model? This can't be undone."
+ },
+ "cmp.close": {
+  "zh-Hant": "關閉",
+  "en": "Close"
+ },
+ "cmp.count": {
+  "zh-Hant": "已比 {n} 組",
+  "en": "{n} compared"
+ },
+ "cmp.hint": {
+  "zh-Hant": "我們還不知道哪個方法最好。同一段文字給你兩種標法，選比較好讀的那個。",
+  "en": "We don't know yet which method is best. You see one passage marked two ways and pick the one that reads better."
+ },
+ "cmp.more": {
+  "zh-Hant": "繼續比",
+  "en": "Compare more"
+ },
+ "cmp.none": {
+  "zh-Hant": "這份文件找不到兩種標法看得出差別的段落。換一份長一點的試試。",
+  "en": "No passage here shows a clear difference between two methods. Try a longer document."
+ },
+ "cmp.open": {
+  "zh-Hant": "盲比：哪一種好讀？",
+  "en": "Blind test: which reads better?"
+ },
+ "cmp.report_hint": {
+  "zh-Hant": "願意的話，把結果回報給我們。會在 GitHub 開一張填好的回報單，內容就是下面這幾行，沒有書名也沒有內文；你按送出才會送。需要 GitHub 帳號，回報是公開的。",
+  "en": "If you'd like to help, send us your results. This opens a filled-in GitHub form containing only the lines below, with no titles or text from your documents. Nothing is sent until you submit it. You need a GitHub account, and reports are public."
+ },
+ "cmp.result": {
+  "zh-Hant": "看結果",
+  "en": "See results"
+ },
+ "cmp.same": {
+  "zh-Hant": "差不多",
+  "en": "About the same"
+ },
+ "cmp.send": {
+  "zh-Hant": "到 GitHub 回報",
+  "en": "Report on GitHub"
+ },
+ "cmp.skip": {
+  "zh-Hant": "跳過",
+  "en": "Skip"
+ },
+ "cmp.title": {
+  "zh-Hant": "哪一種比較好讀？",
+  "en": "Which one reads better?"
+ },
+ "cmp.wins_left": {
+  "zh-Hant": "左邊好",
+  "en": "Left better"
+ },
+ "cmp.wins_right": {
+  "zh-Hant": "右邊好",
+  "en": "Right better"
+ },
+ "err.already_running": {
+  "zh-Hant": "已經有一個服務在用這份資料：{url}",
+  "en": "Another server is already using this data: {url}"
+ },
+ "err.api_timeout": {
+  "zh-Hant": "等太久了，工作還沒跑完。",
+  "en": "Timed out waiting for the job to finish."
+ },
+ "err.archive": {
+  "zh-Hant": "這是壓縮檔。請先解壓縮，再把裡面的 epub、docx、txt 或 md 放進來。",
+  "en": "This is an archive. Unpack it and add the EPUB, DOCX, TXT or MD file inside."
+ },
+ "err.bad_backend": {
+  "zh-Hant": "設定檔的 backend 只能是 local 或 ssh，不能是「{backend}」。",
+  "en": "In the config file, backend must be “local” or “ssh”, not “{backend}”."
+ },
+ "err.bad_docx": {
+  "zh-Hant": "這個 Word 檔打不開，可能不完整、壞了或有密碼保護。",
+  "en": "This Word file can't be opened. It may be incomplete, damaged or password-protected."
+ },
+ "err.bad_epub": {
+  "zh-Hant": "這本 epub 打不開，檔案可能不完整或壞了。請重新下載或換一個檔案。",
+  "en": "This EPUB can't be opened. It may be incomplete or damaged; try downloading it again."
+ },
+ "err.bad_file": {
+  "zh-Hant": "這個檔案讀不了（{detail}）。",
+  "en": "This file couldn't be read ({detail})."
+ },
+ "err.bad_host": {
+  "zh-Hant": "不接受用「{host}」這個名稱連進來。需要的話，把它加進設定檔的 server.hosts。",
+  "en": "Connections to the name “{host}” aren't allowed. If you need it, add it to server.hosts in the config file."
+ },
+ "err.bad_json": {
+  "zh-Hant": "內容不是正確的 JSON 物件。",
+  "en": "The request body isn't a valid JSON object."
+ },
+ "err.bad_origin": {
+  "zh-Hant": "擋下了來自其他網站的請求。",
+  "en": "Blocked a request from another website."
+ },
+ "err.bad_request": {
+  "zh-Hant": "請求的內容不對：{detail}",
+  "en": "Invalid request: {detail}"
+ },
+ "err.binary": {
+  "zh-Hant": "這個檔案不是文字。支援的格式：epub、docx、txt、md。",
+  "en": "This isn't a text file. Supported formats: EPUB, DOCX, TXT, MD."
+ },
+ "err.canceled": {
+  "zh-Hant": "工作被取消了。",
+  "en": "The job was canceled."
+ },
+ "err.disk_full": {
+  "zh-Hant": "磁碟空間不夠。清出一些空間後再試一次。",
+  "en": "The disk is full. Free up some space and try again."
+ },
+ "err.disk_full_download": {
+  "zh-Hant": "磁碟空間不夠下載，需要大約 {gb} GB。",
+  "en": "Not enough disk space for the download. It needs about {gb} GB."
+ },
+ "err.download": {
+  "zh-Hant": "下載沒有完成：{detail}",
+  "en": "The download didn't finish: {detail}"
+ },
+ "err.download_busy": {
+  "zh-Hant": "已經在下載了，請等它結束。",
+  "en": "A download is already in progress."
+ },
+ "err.drm": {
+  "zh-Hant": "這本書有防拷保護（DRM），內容是加密的，沒辦法讀取。請改用沒有防拷的版本。",
+  "en": "This book is copy-protected (DRM). Its contents are encrypted and can't be read. Use a DRM-free copy."
+ },
+ "err.empty_file": {
+  "zh-Hant": "這是空的檔案，沒有內容可以處理。",
+  "en": "This file is empty."
+ },
+ "err.empty_text": {
+  "zh-Hant": "裡面沒有可以標示的文字。",
+  "en": "There is no text to highlight here."
+ },
+ "err.engine_missing": {
+  "zh-Hant": "運算程式開不起來：{detail}",
+  "en": "The processing engine couldn't start: {detail}"
+ },
+ "err.english_missing": {
+  "zh-Hant": "處理英文要先下載英文斷詞模型（{mb} MB）。請到「模型」頁最下面下載。",
+  "en": "English needs its own parser ({mb} MB). Download it at the bottom of the Model page."
+ },
+ "err.epub_check": {
+  "zh-Hant": "產生的 epub 沒有通過檢查（位置：{block}），所以沒有輸出。原檔沒有變動。",
+  "en": "The new EPUB failed its check (at {block}), so nothing was saved. Your original is unchanged."
+ },
+ "err.epub_needs_epub": {
+  "zh-Hant": "只有原檔是 epub 才能匯出 epub（做法是在原書的複本上加標示）。其他格式請匯出網頁。",
+  "en": "Only EPUB originals can be exported as EPUB, because highlights are added to a copy of the book. Export a web page instead."
+ },
+ "err.goal_too_long": {
+  "zh-Hant": "讀者目標太長，最多 {max} 個字。",
+  "en": "The reading goal is too long. Keep it under {max} characters."
+ },
+ "err.gpu_memory": {
+  "zh-Hant": "顯示卡記憶體不夠，可能有別的程式正在用。等它結束後按「重試」，算好的章節都還在。",
+  "en": "The graphics card ran out of memory, probably because another program is using it. Retry once that finishes; completed chapters are kept."
+ },
+ "err.html_file": {
+  "zh-Hant": "目前不支援網頁檔（HTML）。請把文章的文字複製後用「貼上文字」。",
+  "en": "HTML files aren't supported. Copy the article text and paste it in instead."
+ },
+ "err.image": {
+  "zh-Hant": "這是圖片，裡面的字讀不到。請先用文字辨識（OCR）轉成文字。",
+  "en": "This is an image, so its text can't be read. Run it through OCR first."
+ },
+ "err.internal": {
+  "zh-Hant": "程式出錯了：{detail}",
+  "en": "Something went wrong: {detail}"
+ },
+ "err.kindle": {
+  "zh-Hant": "這是 Kindle 格式（mobi／azw），目前不支援。請先轉成 epub。",
+  "en": "Kindle files (mobi/azw) aren't supported. Convert it to EPUB first."
+ },
+ "err.language": {
+  "zh-Hant": "這份文件還不支援：看起來不是中文或英文（中文字 {cjk} 個、英文字母 {latin} 個）。",
+  "en": "This language isn't supported yet. The text doesn't look like Chinese or English ({cjk} Chinese characters, {latin} Latin letters)."
+ },
+ "err.low_memory": {
+  "zh-Hant": "可用記憶體不夠：這個模型大約需要 {need} GB，目前剩 {free} GB。關掉一些程式再試，或換小一點的模型。",
+  "en": "Not enough free memory: this model needs about {need} GB and {free} GB is available. Close some apps or choose a smaller model."
+ },
+ "err.missing_field": {
+  "zh-Hant": "缺少欄位，或內容不是文字：{field}",
+  "en": "Missing or non-text field: {field}"
+ },
+ "err.model_missing": {
+  "zh-Hant": "還沒有下載模型 {model}。",
+  "en": "The model {model} hasn't been downloaded."
+ },
+ "err.need_title": {
+  "zh-Hant": "請給一個標題。程式靠標題判斷哪些內容重要，沒有標題就沒辦法挑重點。",
+  "en": "Add a title. The title is how the model decides what matters, so highlighting needs one."
+ },
+ "err.no_doc": {
+  "zh-Hant": "找不到這份文件，可能已經刪掉了。",
+  "en": "This document wasn't found. It may have been deleted."
+ },
+ "err.no_file": {
+  "zh-Hant": "找不到檔案：{path}",
+  "en": "File not found: {path}"
+ },
+ "err.no_job": {
+  "zh-Hant": "找不到這個工作，可能已經結束了。",
+  "en": "This job wasn't found. It may have finished already."
+ },
+ "err.no_length": {
+  "zh-Hant": "請求沒有寫內容長度（Content-Length）。",
+  "en": "The request is missing Content-Length."
+ },
+ "err.no_level": {
+  "zh-Hant": "單位不能是「{level}」（可以用：{have}）。",
+  "en": "“{level}” isn't an available unit (use one of: {have})."
+ },
+ "err.no_method": {
+  "zh-Hant": "這份結果沒有「{method}」這種方法（有：{have}）。",
+  "en": "These results don't include the method “{method}” (available: {have})."
+ },
+ "err.no_shelf": {
+  "zh-Hant": "還沒設定書櫃的位置（設定檔的 shelf.target）。",
+  "en": "No bookshelf folder is set (shelf.target in the config file)."
+ },
+ "err.no_text": {
+  "zh-Hant": "這本 epub 裡沒有文字，整本可能都是圖片（例如漫畫、掃描書）。",
+  "en": "This EPUB has no text. It may be all images, like a comic or a scanned book."
+ },
+ "err.no_unit": {
+  "zh-Hant": "沒有第 {i} 章（共 {n} 章）。",
+  "en": "There is no chapter {i} (this document has {n})."
+ },
+ "err.no_units": {
+  "zh-Hant": "請至少選一章（這份文件有 {n} 章）。",
+  "en": "Choose at least one chapter (this document has {n})."
+ },
+ "err.not_found": {
+  "zh-Hant": "沒有這個頁面。",
+  "en": "Page not found."
+ },
+ "err.not_ready": {
+  "zh-Hant": "還沒有準備好模型，請先完成「模型設定」。",
+  "en": "The model isn't set up yet. Finish model setup first."
+ },
+ "err.nothing_done": {
+  "zh-Hant": "這份文件還沒有處理好的章節。",
+  "en": "No chapters of this document are ready yet."
+ },
+ "err.offline": {
+  "zh-Hant": "連不上服務。它可能停了，或網路斷了；恢復後會自動更新。",
+  "en": "Can't reach the server. It may have stopped, or the network is down. This page will update when it's back."
+ },
+ "err.old_office": {
+  "zh-Hant": "這是舊版的 Office 檔（.doc）。請用 Word 另存成 .docx 再放進來。",
+  "en": "This is an old Office file (.doc). Save it as .docx in Word and try again."
+ },
+ "err.other_office": {
+  "zh-Hant": "這是試算表、簡報或 OpenDocument 檔。目前只支援 Word 的 .docx。",
+  "en": "This is a spreadsheet, presentation or OpenDocument file. Of the Office formats, only .docx is supported."
+ },
+ "err.out_of_range": {
+  "zh-Hant": "設定 {name} 要是 {lo} 到 {hi} 之間的整數。",
+  "en": "{name} must be a whole number from {lo} to {hi}."
+ },
+ "err.paragraph_too_long": {
+  "zh-Hant": "有一個段落本身就超過模型一次能讀的長度（{tokens} token）。原檔可能沒有分段，請先分段再試。",
+  "en": "One paragraph alone is longer than the model can read ({tokens} tokens). The source may be missing paragraph breaks; add some and try again."
+ },
+ "err.pdf": {
+  "zh-Hant": "目前不支援 PDF。PDF 記的是字在紙上的位置，不是段落，抽出來常常順序錯亂。請改用 epub 和 txt、docx、md 這幾種格式；或把文字複製後用「貼上文字」。",
+  "en": "PDFs aren't supported yet: they store where letters sit on a page, not paragraphs, so extracted text often comes out scrambled. Use an EPUB, DOCX, TXT or MD version, or copy the text and paste it in."
+ },
+ "err.port_busy": {
+  "zh-Hant": "連接埠 {port} 被別的程式佔用了。用 --port 換一個。",
+  "en": "Port {port} is in use. Choose another with --port."
+ },
+ "err.remote_command": {
+  "zh-Hant": "{host} 上的指令失敗：{detail}",
+  "en": "A command failed on {host}: {detail}"
+ },
+ "err.remote_sync": {
+  "zh-Hant": "同步程式到 {host} 失敗：{detail}",
+  "en": "Couldn't sync the program to {host}: {detail}"
+ },
+ "err.remote_version": {
+  "zh-Hant": "{host} 上的程式版本和這台不同，請把兩邊更新成同一版。",
+  "en": "{host} is running a different version. Update both computers to the same version."
+ },
+ "err.rtf": {
+  "zh-Hant": "目前不支援 RTF。請另存成 .docx 或 .txt。",
+  "en": "RTF isn't supported. Save it as .docx or .txt."
+ },
+ "err.shelf_missing": {
+  "zh-Hant": "書櫃的位置連不上：{path}。{detail}",
+  "en": "The bookshelf folder isn't reachable: {path}. {detail}"
+ },
+ "err.simplified_missing": {
+  "zh-Hant": "這份文件是簡體中文（簡體字 {simp} 次、繁體字 {trad} 次），需要安裝 opencc-python-reimplemented 才能處理。",
+  "en": "This text is in Simplified Chinese ({simp} simplified vs. {trad} traditional characters). Install opencc-python-reimplemented to process it."
+ },
+ "err.ssh_no_host": {
+  "zh-Hant": "設定檔的 ssh.host 還沒填要在哪一台電腦跑。",
+  "en": "Set ssh.host in the config file to the computer that should run the model."
+ },
+ "err.storage_missing": {
+  "zh-Hant": "找不到存放資料的位置（{path}）。如果放在外接碟，請把碟接上；接上後會自動繼續。",
+  "en": "The data folder ({path}) isn't available. If it's on an external drive, connect the drive and things will resume on their own."
+ },
+ "err.text_too_big": {
+  "zh-Hant": "文字檔超過 {mb} MB，太大了。請分成幾份。",
+  "en": "Text files can be up to {mb} MB. Split this one into parts."
+ },
+ "err.text_too_long": {
+  "zh-Hant": "{field} 太長，最多 {max} 個字。",
+  "en": "{field} is too long. The limit is {max} characters."
+ },
+ "err.too_big": {
+  "zh-Hant": "檔案太大，上限是 {mb} MB。",
+  "en": "That's too large. The limit is {mb} MB."
+ },
+ "err.too_big_unpacked": {
+  "zh-Hant": "這個檔案解開後大得不合理，沒有處理。",
+  "en": "This file expands to an unreasonable size, so it wasn't processed."
+ },
+ "err.too_long": {
+  "zh-Hant": "「{title}」切開後還是太長（{tokens} token），模型讀不下。",
+  "en": "“{title}” is still too long after splitting ({tokens} tokens) for the model to read."
+ },
+ "err.unreachable": {
+  "zh-Hant": "連不上 {host}，可能沒開機或不在網路上。{detail}",
+  "en": "Can't reach {host}. It may be off or not on the network. {detail}"
+ },
+ "err.upload_cut": {
+  "zh-Hant": "上傳中斷了，請再試一次。",
+  "en": "The upload was interrupted. Try again."
+ },
+ "err.worker_died": {
+  "zh-Hant": "運算程式中途停掉了（代碼 {code}）。算好的章節都還在，可以按「重試」。{detail}",
+  "en": "Processing stopped unexpectedly (code {code}). Completed chapters are kept, so you can retry. {detail}"
+ },
+ "export.current": {
+  "zh-Hant": "目前設定",
+  "en": "Current settings"
+ },
+ "export.suffix": {
+  "zh-Hant": ".標示",
+  "en": ".highlighted"
+ },
+ "export.zip_suffix": {
+  "zh-Hant": "（各版本）",
+  "en": "(all versions)"
+ },
+ "lang.code": {
+  "zh-Hant": "zh-Hant",
+  "en": "en"
+ },
+ "lang.name": {
+  "zh-Hant": "繁體中文",
+  "en": "English"
+ },
+ "level.phrase": {
+  "zh-Hant": "片語",
+  "en": "phrase"
+ },
+ "level.sentence": {
+  "zh-Hant": "句",
+  "en": "sentence"
+ },
+ "level.vphrase": {
+  "zh-Hant": "向量片語",
+  "en": "vector phrase"
+ },
+ "level.word": {
+  "zh-Hant": "詞",
+  "en": "word"
+ },
+ "mac.add_failed": {
+  "zh-Hant": "有檔案沒有加入",
+  "en": "Some files weren't added"
+ },
+ "mac.address": {
+  "zh-Hant": "那台電腦的網址",
+  "en": "Its address"
+ },
+ "mac.bad_address": {
+  "zh-Hant": "這個網址不對，例如 my-computer:8862。",
+  "en": "That address isn't valid. Try something like my-computer:8862."
+ },
+ "mac.change": {
+  "zh-Hant": "改連線設定…",
+  "en": "Change connection…"
+ },
+ "mac.choose": {
+  "zh-Hant": "選擇…",
+  "en": "Choose…"
+ },
+ "mac.choose_what": {
+  "zh-Hant": "選擇 rhl 程式（在專案資料夾的 .venv/bin 裡）",
+  "en": "Choose the rhl program (in the project folder, under .venv/bin)"
+ },
+ "mac.connect": {
+  "zh-Hant": "開始",
+  "en": "Continue"
+ },
+ "mac.connecting": {
+  "zh-Hant": "正在連線…",
+  "en": "Connecting…"
+ },
+ "mac.connection": {
+  "zh-Hant": "連線設定…",
+  "en": "Connection…"
+ },
+ "mac.connection_title": {
+  "zh-Hant": "連線設定",
+  "en": "Connection"
+ },
+ "mac.done": {
+  "zh-Hant": "處理好了，可以開始讀。",
+  "en": "Ready to read."
+ },
+ "mac.failed": {
+  "zh-Hant": "處理沒有完成，打開看原因。",
+  "en": "Processing didn't finish. Open the app to see why."
+ },
+ "mac.found": {
+  "zh-Hant": "使用 {path}",
+  "en": "Using {path}"
+ },
+ "mac.library": {
+  "zh-Hant": "書庫",
+  "en": "Library"
+ },
+ "mac.mode_local": {
+  "zh-Hant": "這台 Mac",
+  "en": "This Mac"
+ },
+ "mac.mode_remote": {
+  "zh-Hant": "另一台已經在跑的電腦",
+  "en": "Another computer that's already running it"
+ },
+ "mac.no_command": {
+  "zh-Hant": "這台 Mac 還沒有安裝運算程式。請照專案 README 的「安裝」做一次，或選擇已經裝好的 rhl。",
+  "en": "The processing program isn't installed on this Mac. Follow “Install” in the project's README, or choose an existing rhl program."
+ },
+ "mac.ok": {
+  "zh-Hant": "好",
+  "en": "OK"
+ },
+ "mac.open": {
+  "zh-Hant": "打開…",
+  "en": "Open…"
+ },
+ "mac.reload": {
+  "zh-Hant": "重新載入",
+  "en": "Reload"
+ },
+ "mac.save_failed": {
+  "zh-Hant": "存檔失敗：{detail}",
+  "en": "Couldn't save the file: {detail}"
+ },
+ "mac.start_failed": {
+  "zh-Hant": "運算程式開不起來。\n{detail}",
+  "en": "The processing program didn't start.\n{detail}"
+ },
+ "mac.starting": {
+  "zh-Hant": "正在啟動…",
+  "en": "Starting…"
+ },
+ "mac.stopped": {
+  "zh-Hant": "運算程式停掉了，按「重試」重新啟動。處理好的章節都還在。\n{detail}",
+  "en": "The processing program stopped. Retry to start it again. Completed chapters are kept.\n{detail}"
+ },
+ "mac.unreachable": {
+  "zh-Hant": "連不上 {address}。那台電腦可能沒開機、不在同一個網路，或程式沒有在跑。",
+  "en": "Can't reach {address}. That computer may be off, on another network, or not running the program."
+ },
+ "mac.upload_failed": {
+  "zh-Hant": "檔案傳不過去。",
+  "en": "The file couldn't be sent."
+ },
+ "mac.welcome": {
+  "zh-Hant": "歡迎使用閱讀重點標示",
+  "en": "Welcome to Reading Highlight"
+ },
+ "mac.welcome_what": {
+  "zh-Hant": "標示重點要跑語言模型。你想在哪一台電腦上跑？",
+  "en": "Highlighting runs a language model. Which computer should run it?"
+ },
+ "method.attn.desc": {
+  "zh-Hant": "標題相關度和被回看量的加權平均（預設）。",
+  "en": "A weighted average of title relevance and how often later text looks back (default)."
+ },
+ "method.attn.name": {
+  "zh-Hant": "注意力法",
+  "en": "Attention"
+ },
+ "method.cppl.desc": {
+  "zh-Hant": "先知道標題之後，這段字變得多好預測。",
+  "en": "How much easier the text is to predict once the title is known."
+ },
+ "method.cppl.name": {
+  "zh-Hant": "對比困惑度",
+  "en": "Contrastive perplexity"
+ },
+ "method.embed.desc": {
+  "zh-Hant": "片語和標題的語意有多接近（bge-m3）。",
+  "en": "How close a phrase is in meaning to the title (bge-m3)."
+ },
+ "method.embed.name": {
+  "zh-Hant": "嵌入",
+  "en": "Embeddings"
+ },
+ "method.freq.desc": {
+  "zh-Hant": "實詞在本章出現幾次（對照用）。",
+  "en": "How often a content word appears in the chapter (for comparison)."
+ },
+ "method.freq.name": {
+  "zh-Hant": "詞頻",
+  "en": "Word frequency"
+ },
+ "method.gptsm.desc": {
+  "zh-Hant": "語言模型一輪一輪刪字，越晚被刪的越重要。",
+  "en": "A language model trims the text in rounds; words that survive longer matter more."
+ },
+ "method.gptsm.name": {
+  "zh-Hant": "刪字法",
+  "en": "Text shortening"
+ },
+ "method.icr_sel.desc": {
+  "zh-Hant": "模型讀到標題時，注意力落在文章的哪裡。",
+  "en": "Where the model's attention lands when it reads the title."
+ },
+ "method.icr_sel.name": {
+  "zh-Hant": "只用標題相關度",
+  "en": "Title relevance only"
+ },
+ "method.titlechar.desc": {
+  "zh-Hant": "字有沒有出現在標題裡（對照用）。",
+  "en": "Whether the word appears in the title (for comparison)."
+ },
+ "method.titlechar.name": {
+  "zh-Hant": "標題字比對",
+  "en": "Title match"
+ },
+ "page.avg_off": {
+  "zh-Hant": "關 {n} 筆，平均 {v}",
+  "en": "Off: {n} timed, average {v}"
+ },
+ "page.avg_on": {
+  "zh-Hant": "開 {n} 筆，平均 {v}",
+  "en": "On: {n} timed, average {v}"
+ },
+ "page.bold": {
+  "zh-Hant": "加粗",
+  "en": "Bold"
+ },
+ "page.cancel": {
+  "zh-Hant": "取消",
+  "en": "Cancel"
+ },
+ "page.cap": {
+  "zh-Hant": "每句粗體上限",
+  "en": "Most bold per sentence"
+ },
+ "page.cap_n": {
+  "zh-Hant": "{n} 個",
+  "en": "{n}"
+ },
+ "page.clear": {
+  "zh-Hant": "全部清除",
+  "en": "Clear all"
+ },
+ "page.clear_confirm": {
+  "zh-Hant": "清除全部計時紀錄？這沒辦法復原。",
+  "en": "Clear all timing records? This can't be undone."
+ },
+ "page.click_hint": {
+  "zh-Hant": "點任何一個{level}可以看它的分數。標題不標示；小字是註腳和參考資料，沒有給模型讀。",
+  "en": "Click any {level} to see its scores. Headings aren't marked. Small text is footnotes and references, which the model doesn't read."
+ },
+ "page.cmd_hint": {
+  "zh-Hant": "貼到終端機執行，用的是上面這組設定，標的位置和這裡一模一樣；分數已經算好，幾秒就完成。epub 的淡化用透明度，深淺會跟著閱讀器的字色走。",
+  "en": "Run it in a terminal. It uses the settings above and marks exactly what you see here. Scores are already computed, so it takes a few seconds. EPUB fading uses opacity, so it follows your reader's text color."
+ },
+ "page.contents": {
+  "zh-Hant": "目錄",
+  "en": "Contents"
+ },
+ "page.contrast": {
+  "zh-Hant": "①淡 1 對比 {a}:1，②淡 2 對比 {b}:1（下限 4.5）",
+  "en": "①Fade 1 contrast {a}:1, ②fade 2 contrast {b}:1 (never below 4.5)"
+ },
+ "page.copied": {
+  "zh-Hant": "已複製",
+  "en": "Copied"
+ },
+ "page.copy_cmd": {
+  "zh-Hant": "複製產生 epub 的指令",
+  "en": "Copy the EPUB command"
+ },
+ "page.cpm": {
+  "zh-Hant": "字／分",
+  "en": "chars/min"
+ },
+ "page.csv": {
+  "zh-Hant": "匯出 CSV",
+  "en": "Export CSV"
+ },
+ "page.csv_head": {
+  "zh-Hant": "開始時間|書|章|標示|方法|單位|加粗%|淡化%|字數|秒|字每分|中途切換",
+  "en": "Started|Book|Chapter|Highlighting|Method|Unit|Bold %|Fade %|Length|Seconds|Per minute|Changed midway"
+ },
+ "page.csv_name": {
+  "zh-Hant": "閱讀速度紀錄.csv",
+  "en": "reading-speed.csv"
+ },
+ "page.delete_row": {
+  "zh-Hant": "刪掉這筆",
+  "en": "Delete this row"
+ },
+ "page.deleted": {
+  "zh-Hant": "這份文件已經從書庫刪掉了。畫面上的內容還能讀，但不能再匯出。",
+  "en": "This document was deleted from the library. You can keep reading, but exporting won't work."
+ },
+ "page.done": {
+  "zh-Hant": "讀完了",
+  "en": "Finished"
+ },
+ "page.drop_timing": {
+  "zh-Hant": "取消那一筆",
+  "en": "Discard it"
+ },
+ "page.epub_only": {
+  "zh-Hant": "原檔是 epub 才能匯出 epub。",
+  "en": "EPUB export needs an EPUB original."
+ },
+ "page.export": {
+  "zh-Hant": "匯出",
+  "en": "Export"
+ },
+ "page.export_epub": {
+  "zh-Hant": "匯出 epub",
+  "en": "Export EPUB"
+ },
+ "page.export_hint": {
+  "zh-Hant": "用上面這組設定，標的位置和這裡看到的一樣。原檔不會變。",
+  "en": "Uses the settings above and marks exactly what you see here. Your original file isn't changed."
+ },
+ "page.export_html": {
+  "zh-Hant": "匯出網頁",
+  "en": "Export web page"
+ },
+ "page.export_partial": {
+  "zh-Hant": "只有處理好的 {n} 章會有標示（全書 {total} 章），其他章是原文。",
+  "en": "Only the {n} processed {n|chapter|chapters} of {total} will be highlighted. The rest stay plain."
+ },
+ "page.export_versions": {
+  "zh-Hant": "匯出勾選的版本",
+  "en": "Export selected"
+ },
+ "page.exported": {
+  "zh-Hant": "做好了：{name}",
+  "en": "Ready: {name}"
+ },
+ "page.fade": {
+  "zh-Hant": "淡化（每級）",
+  "en": "Fade (per level)"
+ },
+ "page.faster": {
+  "zh-Hant": "，開比關快 {p}%",
+  "en": "(on is {p}% faster)"
+ },
+ "page.go_back": {
+  "zh-Hant": "回去那一章",
+  "en": "Go back to it"
+ },
+ "page.goal": {
+  "zh-Hant": "讀者目標：{goal}",
+  "en": "Reading goal: {goal}"
+ },
+ "page.goal_name": {
+  "zh-Hant": "目標：{goal}",
+  "en": "Goal: {goal}"
+ },
+ "page.key_h": {
+  "zh-Hant": "鍵盤 H",
+  "en": "Press H"
+ },
+ "page.language": {
+  "zh-Hant": "介面語言",
+  "en": "Language"
+ },
+ "page.level": {
+  "zh-Hant": "單位",
+  "en": "Unit"
+ },
+ "page.library": {
+  "zh-Hant": "← 書庫",
+  "en": "← Library"
+ },
+ "page.make_epub": {
+  "zh-Hant": "做成 epub",
+  "en": "Make an EPUB"
+ },
+ "page.marks": {
+  "zh-Hant": "標示",
+  "en": "Highlighting"
+ },
+ "page.marks_hint": {
+  "zh-Hant": "關掉就是原文，設定都留著。鍵盤按 H 也能切。",
+  "en": "Turn it off to see the plain text. Your settings are kept. You can also press H."
+ },
+ "page.marks_off": {
+  "zh-Hant": "標示：關",
+  "en": "Highlighting: off"
+ },
+ "page.marks_on": {
+  "zh-Hant": "標示：開",
+  "en": "Highlighting: on"
+ },
+ "page.merge": {
+  "zh-Hant": "短段合併",
+  "en": "Group short paragraphs"
+ },
+ "page.merge_hint": {
+  "zh-Hant": "詩、對話多的小說用：連續的短段一起算比例，才不會行行都粗。",
+  "en": "For poetry or dialogue: counts runs of short paragraphs together, so not every line gets a bold phrase."
+ },
+ "page.merge_n": {
+  "zh-Hant": "湊到 {n} 個單位",
+  "en": "Up to {n} units"
+ },
+ "page.merge_off": {
+  "zh-Hant": "不併",
+  "en": "Off"
+ },
+ "page.method": {
+  "zh-Hant": "方法",
+  "en": "Method"
+ },
+ "page.mixed": {
+  "zh-Hant": "・中途有切換，不算進平均",
+  "en": "(settings changed midway, so it won't count toward the average)"
+ },
+ "page.n_units": {
+  "zh-Hant": "{n} 章",
+  "en": "{n} {n|chapter|chapters}"
+ },
+ "page.new_units": {
+  "zh-Hant": "又有 {n} 章處理好了。",
+  "en": "{n} more {n|chapter is|chapters are} ready."
+ },
+ "page.next": {
+  "zh-Hant": "下一章 →",
+  "en": "Next →"
+ },
+ "page.no_limit": {
+  "zh-Hant": "不限",
+  "en": "No limit"
+ },
+ "page.not_done": {
+  "zh-Hant": "還沒處理，點這裡去加選",
+  "en": "Not processed yet. Click to add it."
+ },
+ "page.note": {
+  "zh-Hant": "註",
+  "en": "Note"
+ },
+ "page.off": {
+  "zh-Hant": "關",
+  "en": "Off"
+ },
+ "page.on": {
+  "zh-Hant": "開",
+  "en": "On"
+ },
+ "page.on_shelf": {
+  "zh-Hant": "已放上書櫃（{n} 個檔）。",
+  "en": "Added to your bookshelf ({n} {n|file|files})."
+ },
+ "page.other_timing": {
+  "zh-Hant": "「{title}」還在計時，已暫停 {time}。",
+  "en": "“{title}” is still being timed (paused at {time})."
+ },
+ "page.paused": {
+  "zh-Hant": "已暫停",
+  "en": "Paused"
+ },
+ "page.pick_version": {
+  "zh-Hant": "請至少勾選一個版本。",
+  "en": "Select at least one version."
+ },
+ "page.prev": {
+  "zh-Hant": "← 上一章",
+  "en": "← Previous"
+ },
+ "page.ratio": {
+  "zh-Hant": "比例（每段）",
+  "en": "How much (per paragraph)"
+ },
+ "page.reference": {
+  "zh-Hant": "參考資料",
+  "en": "Reference"
+ },
+ "page.reload": {
+  "zh-Hant": "載入",
+  "en": "Load"
+ },
+ "page.reset": {
+  "zh-Hant": "回到預設",
+  "en": "Reset to defaults"
+ },
+ "page.settings": {
+  "zh-Hant": "設定",
+  "en": "Settings"
+ },
+ "page.shelf": {
+  "zh-Hant": "放上書櫃",
+  "en": "Add to bookshelf"
+ },
+ "page.shelf_versions": {
+  "zh-Hant": "勾選的版本放上書櫃",
+  "en": "Add selected to bookshelf"
+ },
+ "page.size": {
+  "zh-Hant": "字級",
+  "en": "Text size"
+ },
+ "page.slower": {
+  "zh-Hant": "，開比關慢 {p}%",
+  "en": "(on is {p}% slower)"
+ },
+ "page.speed": {
+  "zh-Hant": "閱讀速度",
+  "en": "Reading speed"
+ },
+ "page.speed_hint": {
+  "zh-Hant": "在章名下面按「開始讀」。斜體的是中途切過開關或改過設定，不算進平均。",
+  "en": "Press “Start timing” under a chapter title. Rows in italics had settings changed midway and don't count toward the average."
+ },
+ "page.st_bold": {
+  "zh-Hant": "加粗",
+  "en": "Bold"
+ },
+ "page.st_fade1": {
+  "zh-Hant": "淡 1",
+  "en": "Fade 1"
+ },
+ "page.st_fade2": {
+  "zh-Hant": "淡 2",
+  "en": "Fade 2"
+ },
+ "page.st_none": {
+  "zh-Hant": "不標示（標點或標題）",
+  "en": "Not marked (punctuation or heading)"
+ },
+ "page.st_noscore": {
+  "zh-Hant": "不動（算不出分數）",
+  "en": "Plain (no score)"
+ },
+ "page.st_plain": {
+  "zh-Hant": "不動",
+  "en": "Plain"
+ },
+ "page.start": {
+  "zh-Hant": "開始讀（計時）",
+  "en": "Start timing"
+ },
+ "page.stats_groups": {
+  "zh-Hant": "，分 {n} 組（太長，照小節切）",
+  "en": "in {n} parts (long chapter, split at subheadings)"
+ },
+ "page.stats_marks": {
+  "zh-Hant": "加粗 {b}（{bp}）・淡 1 {f}（{fp}）・淡 2 {g}（{gp}）",
+  "en": "Bold {b} ({bp}), fade 1 {f} ({fp}), fade 2 {g} ({gp})"
+ },
+ "page.stats_n": {
+  "zh-Hant": "內容{level} {n} 個",
+  "en": "{n} content units ({level})"
+ },
+ "page.stats_tokens": {
+  "zh-Hant": "模型讀了 {n} token",
+  "en": "The model read {n} tokens"
+ },
+ "page.still_running": {
+  "zh-Hant": "其他章還在處理，可以先讀這些。",
+  "en": "Other chapters are still being processed. You can read these now."
+ },
+ "page.strength": {
+  "zh-Hant": "淡化程度",
+  "en": "Fade strength"
+ },
+ "page.style": {
+  "zh-Hant": "樣式",
+  "en": "Style"
+ },
+ "page.this_unit": {
+  "zh-Hant": "本章",
+  "en": "This chapter"
+ },
+ "page.time": {
+  "zh-Hant": "時間",
+  "en": "Time"
+ },
+ "page.timing": {
+  "zh-Hant": "計時中",
+  "en": "Timing"
+ },
+ "page.tip_first": {
+  "zh-Hant": "建議一章開、一章關，交替著讀。同一章不要讀第二次。",
+  "en": "Try alternating: one chapter with highlighting, one without. Don't time the same chapter twice."
+ },
+ "page.tip_off": {
+  "zh-Hant": "上一筆是「開」，這章建議關著讀。同一章不要讀第二次。",
+  "en": "Your last chapter had highlighting on, so try this one with it off. Don't time the same chapter twice."
+ },
+ "page.tip_on": {
+  "zh-Hant": "上一筆是「關」，這章建議開著讀。同一章不要讀第二次。",
+  "en": "Your last chapter had highlighting off, so try this one with it on. Don't time the same chapter twice."
+ },
+ "page.title_suffix": {
+  "zh-Hant": "（標示）",
+  "en": "(highlighted)"
+ },
+ "page.too_short": {
+  "zh-Hant": "只有 {time}，可能是誤按。還是要記下來嗎？",
+  "en": "That was only {time}. Record it anyway?"
+ },
+ "page.top": {
+  "zh-Hant": "前 {p}%",
+  "en": "Top {p}%"
+ },
+ "page.top_hint": {
+  "zh-Hant": "「前 X%」是在本章所有{level}裡的排名；加粗與否看的是同一段裡的排名。",
+  "en": "“Top X%” is the rank among every {level} in this chapter. What gets bold depends on the rank within its paragraph."
+ },
+ "page.unaligned": {
+  "zh-Hant": "有 {n} 段對不回原書，沒有標示。",
+  "en": "{n} {n|paragraph|paragraphs} couldn't be matched to the original and {n|was|were} left plain."
+ },
+ "page.unit": {
+  "zh-Hant": "章",
+  "en": "Chapter"
+ },
+ "page.variant": {
+  "zh-Hant": "結果",
+  "en": "Results"
+ },
+ "page.variant_std": {
+  "zh-Hant": "標準",
+  "en": "Standard"
+ },
+ "page.version_now": {
+  "zh-Hant": "目前設定",
+  "en": "Current settings"
+ },
+ "page.versions": {
+  "zh-Hant": "一次匯出多個版本",
+  "en": "Export several versions"
+ },
+ "page.was_note": {
+  "zh-Hant": "（原為註）",
+  "en": "(from a footnote)"
+ },
+ "page.was_reference": {
+  "zh-Hant": "（原為參考資料）",
+  "en": "(from references)"
+ },
+ "page.weight": {
+  "zh-Hant": "加粗粗細",
+  "en": "Bold weight"
+ },
+ "page.weight_icr": {
+  "zh-Hant": "權重：標題相關度",
+  "en": "Weight: title relevance"
+ },
+ "page.weight_icr_value": {
+  "zh-Hant": "{a}%／被回看量 {b}%",
+  "en": "{a}% / looked back at {b}%"
+ },
+ "page.with_refs": {
+  "zh-Hant": "含註腳和參考資料",
+  "en": "With footnotes and references"
+ },
+ "page.working": {
+  "zh-Hant": "製作中…",
+  "en": "Working…"
+ },
+ "page.wpm": {
+  "zh-Hant": "單字／分",
+  "en": "words/min"
+ },
+ "phase.embed": {
+  "zh-Hant": "算嵌入 {done}/{total}",
+  "en": "Computing embeddings {done}/{total}"
+ },
+ "phase.model": {
+  "zh-Hant": "讀文章 {done}/{total}　{item}",
+  "en": "Reading {done}/{total}  {item}"
+ },
+ "phase.nlp": {
+  "zh-Hant": "斷詞 {done}/{total}",
+  "en": "Parsing sentences {done}/{total}"
+ },
+ "phase.reconnecting": {
+  "zh-Hant": "連線斷了，正在重新連到 {item}",
+  "en": "Connection lost; reconnecting to {item}"
+ },
+ "phase.start": {
+  "zh-Hant": "準備中",
+  "en": "Getting ready"
+ },
+ "phase.waiting": {
+  "zh-Hant": "顯示卡正在忙別的工作，排隊等它空出來",
+  "en": "Waiting for the graphics card to finish another job"
+ },
+ "preset.bold": {
+  "zh-Hant": "只加粗",
+  "en": "Bold only"
+ },
+ "preset.fade": {
+  "zh-Hant": "只淡化",
+  "en": "Fade only"
+ },
+ "preset.merged": {
+  "zh-Hant": "標準＋短段合併",
+  "en": "Standard, short paragraphs grouped"
+ },
+ "preset.sentence": {
+  "zh-Hant": "整句",
+  "en": "Whole sentences"
+ },
+ "preset.standard": {
+  "zh-Hant": "標準（片語）",
+  "en": "Standard (phrases)"
+ },
+ "preset.title": {
+  "zh-Hant": "標題優先",
+  "en": "Title first"
+ },
+ "preset.vphrase": {
+  "zh-Hant": "向量片語",
+  "en": "Vector phrases"
+ },
+ "signal.cppl": {
+  "zh-Hant": "對比困惑度",
+  "en": "Contrastive perplexity"
+ },
+ "signal.embed": {
+  "zh-Hant": "嵌入",
+  "en": "Embeddings"
+ },
+ "signal.freq": {
+  "zh-Hant": "詞頻",
+  "en": "Word frequency"
+ },
+ "signal.gptsm": {
+  "zh-Hant": "刪字法",
+  "en": "Text shortening"
+ },
+ "signal.icr_sel": {
+  "zh-Hant": "標題相關度",
+  "en": "Title relevance"
+ },
+ "signal.lookback": {
+  "zh-Hant": "被回看量",
+  "en": "Looked back at"
+ },
+ "signal.titlechar": {
+  "zh-Hant": "標題字比對",
+  "en": "Title match"
+ },
+ "ssh.attached": {
+  "zh-Hant": "同一份工作已經在 {host} 上，直接接著等結果。",
+  "en": "{host} already has this job; picking up where it left off."
+ },
+ "ssh.monitor": {
+  "zh-Hant": "進度也可以看 {url}",
+  "en": "You can also follow progress at {url}"
+ },
+ "ssh.sent": {
+  "zh-Hant": "已送到 {host}，開始跑。",
+  "en": "Sent to {host}; running."
+ },
+ "ssh.syncing": {
+  "zh-Hant": "{host} 上的程式不是最新版，先同步…",
+  "en": "The code on {host} is out of date; syncing…"
+ },
+ "unit.front": {
+  "zh-Hant": "（開頭）",
+  "en": "(Opening)"
+ },
+ "unit.whole": {
+  "zh-Hant": "（整份）",
+  "en": "(Whole document)"
+ },
+ "worker.budget": {
+  "zh-Hant": "一組最多 {budget} token（模型上限 {max}，記憶體估計 {vram}）",
+  "en": "Up to {budget} tokens per group (model limit {max}, memory estimate {vram})"
+ },
+ "worker.job_name": {
+  "zh-Hant": "閱讀重點-標示 {title}",
+  "en": "Highlighting {title}"
+ },
+ "worker.job_stage": {
+  "zh-Hant": "處理文件",
+  "en": "Processing document"
+ },
+ "worker.job_unit": {
+  "zh-Hant": "章",
+  "en": "chapters"
+ },
+ "worker.nlp_done": {
+  "zh-Hant": "斷詞完成 {sec} 秒",
+  "en": "Parsing done in {sec} s"
+ },
+ "worker.nlp_item": {
+  "zh-Hant": "斷詞 {i}/{n}",
+  "en": "Parsing {i}/{n}"
+ },
+ "worker.no_heads": {
+  "zh-Hant": "這個模型沒有挑頭設定檔，標題相關度用全部的注意力頭，效果可能差一些",
+  "en": "No calibrated attention heads for this model; using all heads, so results may be weaker"
+ },
+ "worker.peak_metric": {
+  "zh-Hant": "峰值顯存 GB",
+  "en": "Peak VRAM GB"
+ },
+ "worker.smaller_chunk": {
+  "zh-Hant": "記憶體不夠，分段改成 {chunk} token 重算這一組",
+  "en": "Low on memory; retrying this group in {chunk}-token chunks"
+ },
+ "worker.unit_done": {
+  "zh-Hant": "[{i}/{n}] {title}：{tokens} token、{groups} 組、峰值記憶體 {peak} GB",
+  "en": "[{i}/{n}] {title}: {tokens} tokens, {groups} {groups|group|groups}, peak memory {peak} GB"
+ }
+}

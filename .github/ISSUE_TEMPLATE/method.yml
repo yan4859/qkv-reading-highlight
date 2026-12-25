@@ -1,0 +1,34 @@
+name: Which method reads better? · 哪個方法好？
+description: Send the results of the blind test on the reading page · 回報閱讀頁「盲比」的結果
+labels: [method-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easiest way: open a document, press **Blind test: which reads better?** in the Settings panel, compare a few passages, then press **Report on GitHub**. The first box fills itself in.
+        最簡單的做法：打開一份文件，在設定裡按「盲比：哪一種好讀？」，比幾組後按「到 GitHub 回報」，第一格會自動填好。
+  - type: textarea
+    id: results
+    attributes:
+      label: Results · 結果
+      description: Votes for the first one / about the same / the second one · 前者好／差不多／後者好
+      placeholder: |
+        rhl-compare v1 | lang=zh-hant | model=Qwen/Qwen2.5-3B-Instruct
+        method attn vs freq: 3 / 1 / 0
+    validations: { required: true }
+  - type: dropdown
+    id: genre
+    attributes:
+      label: What were you reading? · 讀的是哪一類？
+      options:
+        - Nonfiction or textbook · 非虛構、教科書
+        - Article or news · 文章、新聞
+        - Paper or technical document · 論文、技術文件
+        - Fiction · 小說
+        - Poetry or essay · 詩、散文
+        - Mixed · 都有
+  - type: textarea
+    id: why
+    attributes:
+      label: What made one better? (optional) · 好在哪裡？（可不填）
+      description: Please don't paste copyrighted text · 請不要貼有版權的內文

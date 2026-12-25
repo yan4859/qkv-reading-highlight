@@ -1,0 +1,7 @@
+data
+__pycache__/
+.venv/
+*.pyc
+/dist/
+/macos/build/
+.DS_Store

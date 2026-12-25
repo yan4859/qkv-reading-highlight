@@ -1,0 +1,21 @@
+name: Bug report · 回報問題
+description: Something doesn't work · 有東西壞了
+body:
+  - type: markdown
+    attributes:
+      value: Please don't attach copyrighted books. A short passage you wrote yourself is enough. · 請不要附上有版權的書，自己寫的一小段文字就夠了。
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? · 發生什麼事？原本預期如何？
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 怎麼重現
+    validations: { required: true }
+  - type: input
+    id: env
+    attributes:
+      label: System, graphics card, model · 系統、顯示卡、模型
+      placeholder: macOS 15, Apple M3, Qwen3-0.6B

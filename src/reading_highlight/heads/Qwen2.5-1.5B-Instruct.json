@@ -1,0 +1,30 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "layers": 28,
+ "heads_per_layer": 12,
+ "top_k": 16,
+ "heads_flat": [
+  249,
+  196,
+  245,
+  260,
+  194,
+  271,
+  251,
+  261,
+  263,
+  217,
+  257,
+  219,
+  229,
+  199,
+  174,
+  193
+ ],
+ "selection": {
+  "data": "DRCD_training.json",
+  "n_questions": 1000,
+  "seed": 1216,
+  "method": "QRHead 式：問題當查詢、ICR 校正後注意力落在答案片段上的量，取平均最高的頭"
+ }
+}

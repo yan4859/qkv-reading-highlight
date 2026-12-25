@@ -1,0 +1,18 @@
+name: Highlighting quality · 標示得不好
+description: Bold or faded text that seems wrong · 該粗沒粗、不該淡卻淡了
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: A short passage and its title · 一小段文字和它的標題
+      description: Your own writing or public-domain text only · 只放自己寫的或公有領域的文字
+    validations: { required: true }
+  - type: textarea
+    id: marks
+    attributes:
+      label: What was marked, and what would you mark? · 標了什麼？你會怎麼標？
+    validations: { required: true }
+  - type: input
+    id: model
+    attributes:
+      label: Model and settings · 模型和設定
