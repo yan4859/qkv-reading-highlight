@@ -163,10 +163,13 @@ def load_model(model_id: str = MODEL_ID, device: str = "cuda", *, local_only: bo
     """local_only：只用已經下載好的模型。沒下載時直接說，不會自己偷偷下載好幾 GB。"""
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
+    from . import catalog
+
     register_attention()
     kw = {"local_files_only": True} if local_only else {}
-    tok = AutoTokenizer.from_pretrained(model_id, **kw)
-    model = AutoModelForCausalLM.from_pretrained(model_id, dtype=D.dtype(device), attn_implementation=ATTN_NAME, **kw)
+    src = str(catalog.local_path(model_id) or model_id) if local_only else model_id
+    tok = AutoTokenizer.from_pretrained(src, **kw)
+    model = AutoModelForCausalLM.from_pretrained(src, dtype=D.dtype(device), attn_implementation=ATTN_NAME, **kw)
     model.to(device).eval()
     return tok, model
 

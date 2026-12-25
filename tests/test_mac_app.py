@@ -46,7 +46,7 @@ def rhl(tmp_path):
 
 
 def procs(text: str) -> list[str]:
-    out = subprocess.run(["ps", "-axo", "pid=,command="], capture_output=True, text=True).stdout
+    out = subprocess.run(["ps", "-axwwo", "pid=,command="], capture_output=True, text=True).stdout
     return [x for x in out.splitlines() if text in x and " ps " not in x]
 
 

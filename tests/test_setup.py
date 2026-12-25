@@ -139,3 +139,32 @@ def test_heads_are_bundled_for_every_listed_model(tmp_path, monkeypatch):
     for m in catalog.MODELS:
         heads, where = load_heads(m["id"])
         assert heads and len(heads) == 16 and "heads" in where
+
+
+def test_downloaded_model_can_be_loaded(tmp_path, monkeypatch):
+    """rhl download 抓的是固定版本，快取裡沒有 main 的紀錄：載入時也要找得到（用隨機的迷你模型，不連網路）。"""
+    from tokenizers import Tokenizer, models
+    from transformers import PreTrainedTokenizerFast, Qwen2Config, Qwen2ForCausalLM
+
+    from reading_highlight.model.forward import load_model
+
+    m = catalog.find("Qwen/Qwen2.5-1.5B-Instruct")
+    monkeypatch.setenv("HF_HUB_CACHE", str(tmp_path))
+    snaps = tmp_path / "models--Qwen--Qwen2.5-1.5B-Instruct" / "snapshots"
+    for rev, hidden in (("0" * 40, 16), (m["revision"], 8)):             # 有別的版本時，用固定的那一版
+        Qwen2ForCausalLM(Qwen2Config(vocab_size=8, hidden_size=hidden, intermediate_size=8, num_hidden_layers=1, num_attention_heads=2,
+                                     num_key_value_heads=1)).save_pretrained(snaps / rev)
+        PreTrainedTokenizerFast(tokenizer_object=Tokenizer(models.WordLevel({"a": 0}, "a"))).save_pretrained(snaps / rev)
+    assert catalog.installed(m["id"]) and catalog.local_path(m["id"]).name == m["revision"]
+    tok, model = load_model(m["id"], "cpu", local_only=True)
+    assert model.config.hidden_size == 8 and tok("a")["input_ids"] == [0]
+    with pytest.raises(OSError):
+        load_model("Qwen/Qwen3-0.6B", "cpu", local_only=True)             # 真的沒下載：直接說，不偷偷下載
+
+
+def test_embed_download_includes_weights():
+    """bge-m3 官方只放 pytorch_model.bin 和 sentencepiece 檔，下載清單要包含。"""
+    from fnmatch import fnmatch
+
+    for f in ("pytorch_model.bin", "sentencepiece.bpe.model", "tokenizer.json", "1_Pooling/config.json", "modules.json"):
+        assert any(fnmatch(f, p) for p in catalog.EMBED_FILES), f

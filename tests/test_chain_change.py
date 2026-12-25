@@ -22,7 +22,7 @@ def slow(tmp_path):
 
 
 def workers(data) -> list[int]:
-    out = subprocess.run(["ps", "-axo", "pid=,command="], capture_output=True, text=True).stdout
+    out = subprocess.run(["ps", "-axwwo", "pid=,command="], capture_output=True, text=True).stdout
     return [int(x.split()[0]) for x in out.splitlines() if "fake_worker.py" in x and str(data) in x]
 
 
@@ -75,6 +75,22 @@ def test_10_restart_in_the_middle(slow, tmp_path, sig):
     ran = [x for x in slow.ran() if x.startswith("先|")]
     assert len(set(ran)) == 3 and len(ran) <= 4                                # 最多重算被打斷的那一章
     assert len([j for j in slow.state()["jobs"]]) == 2
+
+
+def test_10_finished_but_not_collected(slow, tmp_path):
+    """強制關閉時剛好有一章算好、還沒存進書庫：重開後直接收下，不重算。"""
+    d = slow.upload(make_epub(tmp_path / "收.epub", title="收"))
+    job = slow.run(d["id"], wait=False)["job"]["id"]
+    running(slow, job)
+    work = slow.data / "work" / job
+    slow.until(lambda: (work / "pid").exists())
+    os.kill(slow.proc.pid, signal.SIGSTOP)                                     # 服務卡住，運算程式繼續跑完全部
+    slow.until(lambda: (work / "state.json").exists())
+    slow.stop(signal.SIGKILL)
+    slow.start()
+    assert slow.wait(job)["state"] == "done" and len(slow.page(d["id"])["units"]) == 3
+    ran = [x for x in slow.ran() if x.startswith("收|")]
+    assert len(ran) == len(set(ran)) == 3
 
 
 def test_11_two_tabs(slow, tmp_path):

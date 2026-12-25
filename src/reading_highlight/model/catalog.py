@@ -21,6 +21,7 @@ MODELS = [
 ]
 EMBED_MODEL = "BAAI/bge-m3"
 FILES = ["*.json", "*.safetensors", "merges.txt", "LICENSE*"]
+EMBED_FILES = [*FILES, "pytorch_model.bin", "*.model"]     # bge-m3 的權重只有舊格式
 STANZA = {"zh-hant": {"package": "gsd_nocharlm", "bytes": 239 * MB, "processors": "tokenize,pos,lemma,depparse"},
           "en": {"package": "default", "bytes": 341 * MB, "processors": "tokenize,mwt,pos,lemma,depparse"}}
 
@@ -38,13 +39,22 @@ def hub_dir() -> Path:
 
 
 def installed(model_id: str) -> bool:
-    """模型的檔案齊不齊。給的是本機資料夾時直接看那個資料夾。"""
+    return local_path(model_id) is not None
+
+
+def local_path(model_id: str) -> Path | None:
+    """下載好、檔案齊全的模型在哪個資料夾；沒有就是 None。給的是本機資料夾時直接看那個資料夾。
+
+    載入要用這個位置，不能只給代號：下載的是固定版本，快取裡沒有「main 是哪一版」的紀錄，
+    只給代號的話 transformers 會去找 main，明明下載好了卻說沒有。固定的版本優先，其次才是別的完整版本。
+    """
     if Path(model_id).is_dir():
-        return any(Path(model_id).glob("*.safetensors"))
+        return Path(model_id) if any(Path(model_id).glob("*.safetensors")) else None
     d = hub_dir() / ("models--" + model_id.replace("/", "--")) / "snapshots"
     if not d.is_dir():
-        return False
-    for s in d.iterdir():
+        return None
+    pinned = (find(model_id) or {}).get("revision")
+    for s in sorted(d.iterdir(), key=lambda s: (s.name != pinned, s.name)):
         if not (s / "config.json").exists():
             continue
         index = s / "model.safetensors.index.json"
@@ -55,8 +65,8 @@ def installed(model_id: str) -> bool:
         else:
             need = {"model.safetensors"}
         if all((s / n).exists() for n in need) and (s / "tokenizer.json").exists():
-            return True
-    return False
+            return s
+    return None
 
 
 def stanza_dir(lang: str) -> Path:

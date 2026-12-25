@@ -11,10 +11,16 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
+        # 分三份同時跑；rest＝前兩份以外的全部，新加的測試檔不會漏掉
+        part:
+          - { name: chain, args: "tests/test_chain_*.py" }
+          - { name: browser, args: "tests/test_browser_*.py tests/test_compare.py tests/test_setup.py" }
+          - { name: rest, args: "--ignore-glob=tests/test_chain_*.py --ignore-glob=tests/test_browser_*.py --ignore=tests/test_compare.py --ignore=tests/test_setup.py" }
+    name: ${{ matrix.part.name }} (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --frozen --group dev
-      - run: uv run pytest -q
+      - run: uv run pytest -q ${{ matrix.part.args }}

@@ -16,7 +16,7 @@ import uuid
 from pathlib import Path
 
 from ..i18n import RhlError, t
-from ..mark.engine import Canceled, make_engine, run_units
+from ..mark.engine import Canceled, leftover_units, make_engine, run_units
 from ..mark.worker import write_json
 from .library import Library, now
 
@@ -260,6 +260,21 @@ class Jobs:
                 log.warning("save job: %s", e)
         self.lib.touch()
 
+    def _recover(self, job: dict, work: Path) -> int:
+        """上次被強制關閉：已經算好、還沒存進書庫的章先收起來，只重算真的沒算完的。"""
+        try:
+            plan = json.loads((work / "todo.json").read_text("utf-8"))
+        except (OSError, ValueError):
+            return 0
+        got = [(i, r) for i, r in leftover_units(work) if i < len(plan["units"])]
+        n = 0
+        for i, r in got:
+            u, key = plan["units"][i], plan["keys"][i]        # key 含內文和選項：書換過就對不上，不會收錯
+            if self.lib.current_key(job["doc"], job["variant"], u) == key and self.lib.store_unit(job["doc"], job["variant"], u, key, r):
+                n += 1
+        (work / "todo.json").unlink(missing_ok=True)
+        return n
+
     def _run(self, job: dict) -> None:
         api = job["kind"] == "api"
         work = self.lib.root / "work" / job["id"]
@@ -279,6 +294,8 @@ class Jobs:
                 if v is None:
                     raise Canceled()
                 opts = v["opts"]
+                if self._recover(job, work):
+                    v = self.lib.get(job["doc"])["variants"][job["variant"]]
                 todo = [i for i in job["units"] if str(i) not in v["units"]]        # 上次算過的不重跑
                 base = len(job["units"]) - len(todo)
                 chars = [doc["units"][i - 1]["chars"] for i in todo]
@@ -312,6 +329,8 @@ class Jobs:
                         self._save(job)
 
             work.mkdir(parents=True, exist_ok=True)
+            if not api:
+                write_json(work / "todo.json", {"units": todo, "keys": keys})
             engine = self.engine_factory(self.get_config())
             run_units(engine, work, inp, t("worker.job_name", title=job["title"][:20]), on_unit=on_unit, on_progress=on_progress,
                       should_cancel=lambda: job["id"] in self.cancel_ids or self.stopping.is_set())

@@ -1746,5 +1746,9 @@
  "worker.unit_done": {
   "zh-Hant": "[{i}/{n}] {title}：{tokens} token、{groups} 組、峰值記憶體 {peak} GB",
   "en": "[{i}/{n}] {title}: {tokens} tokens, {groups} {groups|group|groups}, peak memory {peak} GB"
+ },
+ "err.embed_missing": {
+  "zh-Hant": "嵌入這個方法要另外下載模型（2.3 GB）。請在終端機執行：rhl download BAAI/bge-m3",
+  "en": "The embeddings method needs its own model (2.3 GB). In a terminal, run: rhl download BAAI/bge-m3"
  }
 }

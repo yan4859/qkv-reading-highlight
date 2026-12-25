@@ -163,9 +163,17 @@ class LocalEngine:
                 time.sleep(0.1)
 
 
+def leftover_units(job_dir: Path) -> list[tuple[int, dict]]:
+    """上次被強制關閉時已經算好、還沒收走的單位。先等留下的 worker 結束，免得它還在寫。"""
+    if not job_dir.is_dir():
+        return []
+    LocalEngine.stop_leftover(job_dir)
+    return [(i, r) for i in _units(job_dir) if (r := _load(job_dir / f"unit-{i}.json.gz")) is not None]
+
+
 def _is_worker(pid: int, job_dir: Path) -> bool:
-    """這個 PID 真的是我們的 worker（號碼可能已經被別的程式用走）。"""
-    out = subprocess.run(["ps", "-p", str(pid), "-o", "command="], capture_output=True, text=True).stdout
+    """這個 PID 真的是我們的 worker（號碼可能已經被別的程式用走）。-ww：Linux 預設會把太長的指令截掉。"""
+    out = subprocess.run(["ps", "-ww", "-p", str(pid), "-o", "command="], capture_output=True, text=True).stdout
     return str(job_dir) in out
 
 

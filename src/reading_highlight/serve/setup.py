@@ -156,6 +156,6 @@ def download(items: list[str]) -> int:
             from huggingface_hub import snapshot_download
 
             m = catalog.find(what)
-            snapshot_download(what, revision=m["revision"] if m else None, allow_patterns=catalog.FILES)
+            snapshot_download(what, revision=m["revision"] if m else None, allow_patterns=catalog.EMBED_FILES if what == catalog.EMBED_MODEL else catalog.FILES)
         print(f"✓ {what}", flush=True)
     return 0

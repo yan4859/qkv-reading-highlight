@@ -286,6 +286,15 @@ class Library:
                    **{k: opts[k] for k in ("lang", "goal", "with", "model")}}
         return hashlib.sha256(json.dumps(content, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:24]
 
+    def current_key(self, doc_id: str, vid: str, index: int) -> str | None:
+        """這一章現在應該是哪個 key；文件或結果組已經不在就是 None。"""
+        with self.lock:
+            doc = self.get(doc_id, missing_ok=True)
+            if not doc or vid not in doc["variants"]:
+                return None
+            opts = doc["variants"][vid]["opts"]
+            return self.unit_key(self.texts(doc, opts, [index])[0], opts)
+
     def unit_path(self, key: str) -> Path:
         return self.root / "units" / key[:2] / f"{key}.json.gz"
 

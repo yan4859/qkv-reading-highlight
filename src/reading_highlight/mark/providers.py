@@ -119,8 +119,15 @@ class Embedding(Provider):
         from ..model import device as D
 
         dev = self.ctx.device
-        self.emb = SentenceTransformer("BAAI/bge-m3", device=dev, local_files_only=self.ctx.local_only,
-                                       model_kwargs={"dtype": _half(D.kind(dev))})
+        try:
+            self.emb = SentenceTransformer("BAAI/bge-m3", device=dev, local_files_only=self.ctx.local_only,
+                                           model_kwargs={"dtype": _half(D.kind(dev))})
+        except OSError as e:
+            from .worker import WorkerError
+
+            if self.ctx.local_only:
+                raise WorkerError("embed_missing") from e
+            raise
 
     def unit(self, i: int) -> dict:
         from ..score import aggregate as A
