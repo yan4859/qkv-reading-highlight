@@ -50,7 +50,7 @@ def test_blind_compare(live, open_browser, tmp_path, mobile):  # noqa: F811
     b.click("dialog [data-c=result]", "看結果")
     href = b.js("document.querySelector('#cmp-send').href")
     q = parse_qs(urlparse(href).query)
-    assert href.startswith("https://github.com/yan4859/reading-highlight/issues/new?") and q["template"] == ["method.yml"]
+    assert href.startswith("https://github.com/yan4859/qkv-reading-highlight/issues/new?") and q["template"] == ["method.yml"]
     body = q["results"][0]
     assert body == b.text(".cmp-report").strip()
     assert "盲比用的書" not in href and not any(p[:8] in body for _, ps in CHAPTERS for p in ps)     # 沒有書名、沒有內文

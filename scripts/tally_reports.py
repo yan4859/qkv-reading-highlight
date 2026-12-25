@@ -1,6 +1,6 @@
 """統計 GitHub 上「哪個方法好」的回報（method-report 標籤的 issue）。
 
-    python scripts/tally_reports.py             # 用 gh 讀 yan4859/reading-highlight
+    python scripts/tally_reports.py             # 用 gh 讀 yan4859/qkv-reading-highlight
     python scripts/tally_reports.py --file a.json   # 讀存好的 gh issue list --json author,body 結果
 
 閱讀頁的票是累積的，同一個人再回報會包含前一次，所以同一人、同語言、同模型只取最新一份。
@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-REPO = "yan4859/reading-highlight"
+REPO = "yan4859/qkv-reading-highlight"
 HEAD = re.compile(r"rhl-compare v1 \| lang=(\S+) \| model=(\S+)")
 LINE = re.compile(r"^(method|level) (\w+) vs (\w+): (\d{1,4}) / (\d{1,4}) / (\d{1,4})\s*$", re.M)
 

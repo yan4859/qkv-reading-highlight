@@ -4,7 +4,7 @@ Issues and pull requests are welcome in English or Chinese.
 
 ## The most useful thing you can do
 
-Tell us which highlighting method reads better. Run the blind test on the reading page and [report your votes](https://github.com/yan4859/reading-highlight/issues/new?template=method.yml). `scripts/tally_reports.py` adds up everyone's reports, counting only the latest one from each person per language and model.
+Tell us which highlighting method reads better. Run the blind test on the reading page and [report your votes](https://github.com/yan4859/qkv-reading-highlight/issues/new?template=method.yml). `scripts/tally_reports.py` adds up everyone's reports, counting only the latest one from each person per language and model.
 
 ## Set up
 

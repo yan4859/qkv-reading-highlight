@@ -1,4 +1,4 @@
-# 閱讀重點標示
+# QKV 閱讀重點標示
 
 [English](README.md)
 
@@ -7,6 +7,8 @@
 ![同一段文字，標示前後](docs/images/before-after.png)
 
 做法是讓開源語言模型在你自己的電腦上把文章讀一遍，看它的注意力落在哪裡：看到標題時會回頭找哪些片語、後面的文字一直回看哪些片語。過程中不生成文字，也不改寫，文件不會離開你的電腦。
+
+**為什麼叫 QKV**：模型的注意力由每個 token 的三個向量算出來：查詢（Q）、鍵（K）、值（V）。預設的標示方法三個都用到：拿標題的 Q 去對內文的 K，得到「標題相關度」；拿後面句子的 Q 去對前面文字的 K，再乘上 V 的長度，得到「被回看量」。
 
 - **能讀**：epub、Word（docx）、純文字、Markdown，或直接貼上文字
 - **能得到**：瀏覽器裡的閱讀頁、標好重點的 epub、可以傳到手機的單一網頁
@@ -27,7 +29,7 @@
 
 標示的單位也可以換：片語、向量片語、句。
 
-想公平比較，就打開任何一份文件，在設定裡按「盲比：哪一種好讀？」。同一段文字會用兩種標法並排，不寫哪邊是哪種，你選比較好讀的那個。比六組只要幾分鐘。最後按「到 GitHub 回報」，會開一張已經填好票數的[回報單](https://github.com/yan4859/reading-highlight/issues/new?template=method.yml)。
+想公平比較，就打開任何一份文件，在設定裡按「盲比：哪一種好讀？」。同一段文字會用兩種標法並排，不寫哪邊是哪種，你選比較好讀的那個。比六組只要幾分鐘。最後按「到 GitHub 回報」，會開一張已經填好票數的[回報單](https://github.com/yan4859/qkv-reading-highlight/issues/new?template=method.yml)。
 
 回報的內容只有票數、文件語言和模型名稱，沒有書名和內文，而且要你自己按送出才會送。預設的方法之後可能會照大家的回報調整。
 
@@ -44,8 +46,8 @@
 需要 Python 3.12 以上、[uv](https://docs.astral.sh/uv/)，以及 macOS 或 Linux。
 
 ```bash
-git clone https://github.com/yan4859/reading-highlight
-cd reading-highlight
+git clone https://github.com/yan4859/qkv-reading-highlight
+cd qkv-reading-highlight
 uv sync
 uv run rhl serve
 ```

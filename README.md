@@ -1,4 +1,4 @@
-# Reading Highlight
+# QKV Reading Highlight
 
 [繁體中文](README.zh-Hant.md)
 
@@ -7,6 +7,8 @@ Drop in a book or article. Key phrases turn bold, minor ones fade, and you can s
 ![The same passage before and after highlighting](docs/images/before-after.png)
 
 An open-source language model reads the text on your own computer. The app looks at where the model's attention goes: which phrases it returns to when it sees the title, and which ones later text keeps looking back at. No text is generated, nothing is rewritten, and your documents stay on your machine.
+
+**Why “QKV”:** attention is built from three vectors per token: query (Q), key (K) and value (V). The default method uses all three. Matching the title's Q against the text's K gives title relevance. Matching the Q of later sentences against the K of earlier text, then weighting by the length of V, gives look-back.
 
 - **Reads** EPUB, Word (DOCX), plain text, Markdown, or pasted text
 - **Gives you** a reading page in the browser, a highlighted copy of your EPUB, or a single web page you can send to your phone
@@ -27,7 +29,7 @@ This is an early version, and **we haven't settled which highlighting method wor
 
 You can also mark by phrase, by “vector phrase” or by sentence.
 
-To compare them fairly, open any document and press **Blind test: which reads better?** in the Settings panel. You see one passage marked two ways, without being told which is which, and pick the better one. Six comparisons take a few minutes. **Report on GitHub** then opens a [form](https://github.com/yan4859/reading-highlight/issues/new?template=method.yml) with your votes filled in.
+To compare them fairly, open any document and press **Blind test: which reads better?** in the Settings panel. You see one passage marked two ways, without being told which is which, and pick the better one. Six comparisons take a few minutes. **Report on GitHub** then opens a [form](https://github.com/yan4859/qkv-reading-highlight/issues/new?template=method.yml) with your votes filled in.
 
 The report contains vote counts, the document language and the model name. It has no titles or text from your documents, and nothing is sent until you submit the form yourself. The default method may change based on what people report.
 
@@ -44,8 +46,8 @@ The report contains vote counts, the document language and the model name. It ha
 You need Python 3.12 or later, [uv](https://docs.astral.sh/uv/), and macOS or Linux.
 
 ```bash
-git clone https://github.com/yan4859/reading-highlight
-cd reading-highlight
+git clone https://github.com/yan4859/qkv-reading-highlight
+cd qkv-reading-highlight
 uv sync
 uv run rhl serve
 ```

@@ -5,7 +5,7 @@
 function rhlCompare(api) {
   "use strict";
   const { D, t, esc, store, labelsWith, spansHtml, methodName, levelName, hasLevel } = api;
-  const KEY = "rhl-compare-v1", REPO = "https://github.com/yan4859/reading-highlight";
+  const KEY = "rhl-compare-v1", REPO = "https://github.com/yan4859/qkv-reading-highlight";
   const GROUP = [D.lang || "zh-hant", D.model || "?"].join("|");          // 語言和模型不同，票分開算
   const [MIN, MAX] = D.lang === "en" ? [500, 1100] : [180, 420];          // 一次比多長的文字（字元）
 
